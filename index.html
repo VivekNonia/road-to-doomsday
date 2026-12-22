@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Road to Doomsday: Marvel watch checklist</title>
+<meta name="claude:search" content="A tick-off checklist for watching the Marvel Cinematic Universe in release order before Avengers: Doomsday. Every film and key Disney+ show has a checkbox, a progress counter, a one-tap “up next” card and a filter for Marvel’s official prep list. Styled like a comic-book movie poster, with a red title block, gold accents and halftone dots; also called an MCU watch order or marathon guide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:ital,wght@0,400;0,600;0,800;1,800&display=swap" rel="stylesheet">
+<style>
+:root{--disp:Anton,Impact,"Arial Narrow",sans-serif;--body:Barlow,system-ui,-apple-system,"Segoe UI",sans-serif;--bg:#EEF0F4;--sf:#fff;--ink:#12131A;--mut:#565C6E;--line:#D2D6E0;--red:#EC1D24;--gold:#8A6400;--gold2:#F2B705;--paper:#F4F1E8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0C0D12;--sf:#15161E;--ink:#F3F3F6;--mut:#9DA2B4;--line:#2B2D3A;--gold:#F2C14B;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0C0D12;--sf:#15161E;--ink:#F3F3F6;--mut:#9DA2B4;--line:#2B2D3A;--gold:#F2C14B;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 var(--body)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+main{max-width:680px;margin:0 auto;padding:20px 16px 56px}
+.hero{position:relative;background:var(--red);color:#fff;padding:22px 20px 18px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(rgba(0,0,0,.3) 1.4px,transparent 1.8px) 0 0/9px 9px;-webkit-mask-image:linear-gradient(to left,#000,transparent 65%);mask-image:linear-gradient(to left,#000,transparent 65%)}
+.hero>*{position:relative}
+.hero h1{font:400 clamp(58px,19vw,104px)/.9 var(--disp);text-transform:uppercase;margin:0}
+.hero h1 span{display:block;font-size:.42em;line-height:1;margin-bottom:8px}
+.tagl{margin:14px 0 0;font:800 14px var(--body);text-transform:uppercase;letter-spacing:.03em}
+.lead{margin:16px 0 0;color:var(--mut);max-width:52ch}
+.warn{background:var(--paper);color:#14151C;padding:12px 16px 20px;margin:20px 0 8px;transform:rotate(-.7deg);font-size:15px;font-weight:600;clip-path:polygon(0 0,100% 0,100% 86%,96% 100%,91% 88%,86% 100%,80% 87%,74% 100%,68% 89%,62% 100%,55% 88%,49% 100%,42% 90%,36% 100%,29% 88%,22% 100%,15% 89%,9% 100%,4% 88%,0 98%)}
+.warn b{font:400 19px var(--disp);text-transform:uppercase;color:#C4161C;margin-right:8px}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--bg);padding:12px 0 14px;margin-top:12px;border-bottom:3px solid var(--red)}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:8px}
+.top b{font:400 24px/1 var(--disp);text-transform:uppercase}
+.top span{font:800 16px var(--body);color:var(--gold)}
+.track{height:10px;background:var(--line)}
+.fill{height:100%;width:0;background:linear-gradient(90deg,var(--red),var(--gold2));transition:width .25s}
+.seg{display:flex;gap:8px;margin-top:12px}
+.seg button{flex:1;font:800 13px var(--body);text-transform:uppercase;letter-spacing:.03em;padding:9px 8px;border:2px solid var(--line);background:var(--sf);color:var(--ink);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.next{position:relative;overflow:hidden;background:linear-gradient(135deg,#EC1D24 0%,#B3121F 45%,#4B1D6E 100%);color:#fff;padding:20px 20px 18px;margin:18px 0 0;clip-path:polygon(0 0,calc(100% - 26px) 0,100% 26px,100% 100%,0 100%)}
+.next:empty{display:none}
+.next::before{content:"";position:absolute;inset:0;background:radial-gradient(rgba(0,0,0,.25) 1.3px,transparent 1.7px) 0 0/9px 9px;-webkit-mask-image:linear-gradient(to left,#000,transparent 60%);mask-image:linear-gradient(to left,#000,transparent 60%)}
+.next>*{position:relative}
+.next h3{font:italic 800 15px/1 var(--body);text-transform:uppercase;color:#FFD54F;margin:0 0 8px}
+.next .nt{font:400 clamp(26px,7vw,36px)/1.05 var(--disp);text-transform:uppercase;margin:0}
+.next .nt span{font:600 16px var(--body);color:#FFD54F;margin-left:8px;text-transform:none}
+.next .nn{margin:8px 0 0;font-size:15px}
+.next button{margin-top:16px;font:400 19px var(--disp);text-transform:uppercase;padding:11px 22px;min-height:46px;border:0;background:var(--gold2);color:#14151C;box-shadow:4px 4px 0 #14151C;cursor:pointer}
+.next button:active{transform:translate(2px,2px);box-shadow:2px 2px 0 #14151C}
+.opts{display:flex;justify-content:flex-end;margin:12px 0 0}
+.opts button{font:800 12px var(--body);text-transform:uppercase;padding:7px 12px;border:2px solid var(--line);background:transparent;color:var(--mut);cursor:pointer}
+.opts button[aria-pressed="true"]{border-color:var(--gold2);color:var(--gold)}
+h2{display:flex;align-items:center;gap:10px;font:400 28px/1 var(--disp);text-transform:uppercase;margin:34px 0 6px}
+h2::before{content:"";width:12px;height:12px;background:var(--red);flex:none}
+h2 small{margin-left:auto;font:800 15px var(--body);color:var(--gold)}
+.sub{color:var(--mut);font-size:14px;margin:0 0 8px}
+ul{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:24px 34px 1fr auto;gap:10px;align-items:start;padding:13px 4px;border-bottom:1px solid var(--line);cursor:pointer}
+.row:active{background:var(--sf)}
+.row input{-webkit-appearance:none;appearance:none;width:24px;height:24px;margin:0;border:2px solid var(--mut);background:transparent;cursor:pointer}
+.row input:checked{background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 8.5l3.2 3.2L13 4.8' fill='none' stroke='white' stroke-width='2.6'/%3E%3C/svg%3E") center/16px no-repeat;border-color:var(--red)}
+.n{font:400 22px/1.1 var(--disp);text-transform:uppercase;color:var(--gold);text-align:right}
+.t b{font-weight:600;font-size:17px}
+.t i{font-style:normal;color:var(--mut);margin-left:8px;font-size:14px}
+.t small{display:block;color:var(--mut);font-size:13px;line-height:1.35;margin-top:2px}
+.tag{font-size:12px;font-weight:800;background:var(--gold2);color:#14151C;padding:2px 9px;white-space:nowrap;transform:skew(-8deg)}
+.row.d{opacity:.6}
+.row.d .t b{text-decoration:line-through;text-decoration-thickness:2px;text-decoration-color:var(--red)}
+.row.fin{background:linear-gradient(135deg,#F7F6F1,#D3D8E3);color:#14151C;border:2px solid var(--gold2);padding:16px 14px;margin:8px 0;clip-path:polygon(0 0,calc(100% - 20px) 0,100% 20px,100% 100%,0 100%)}
+.row.fin .t b{font:400 28px/1.05 var(--disp);text-transform:uppercase}
+.row.fin .t i,.row.fin .t small{color:#464C60}
+.row.fin .n{color:#8A6400}
+.mk{margin:8px 0 0;font:700 14px var(--body);color:var(--gold);background:none;border:0;padding:8px 0;cursor:pointer;text-decoration:underline}
+.tips{margin-top:34px}
+.tips h2{margin-top:0}
+.tips ul{border:0}
+.tips li{padding:7px 0 7px 22px;position:relative;font-size:16px}
+.tips li::before{content:"";position:absolute;left:0;top:15px;width:9px;height:9px;background:var(--red)}
+.reset{margin-top:24px;font:800 12px var(--body);text-transform:uppercase;padding:9px 14px;border:2px solid var(--line);background:transparent;color:var(--mut);cursor:pointer}
+input:focus-visible,button:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.fill{transition:none}}
+@media print{.bar,.next,.opts,.mk,.reset{display:none}.row{break-inside:avoid;opacity:1}.hero::before{display:none}}
+</style>
+</head>
+<body>
+<main>
+<header class="hero"><h1><span>Road to</span>Doomsday</h1><p class="tagl">Start from zero. Finish at Doomsday.</p></header>
+<p class="lead">Every Marvel film in release order, so you go in fresh. Tick each one off as you watch.</p>
+<p class="warn"><b>Spoiler alert</b>Avengers: Doomsday has been in theaters since Dec 18. Stay off social media and YouTube until you’ve seen it.</p>
+<div class="bar">
+  <div class="top"><b id="cnt">0 of 0 watched</b><span id="pct">0%</span></div>
+  <div class="track"><div class="fill" id="fill"></div></div>
+  <div class="seg">
+    <button id="fAll" aria-pressed="true">All films and shows</button>
+    <button id="fOff" aria-pressed="false">Marvel’s short list</button>
+  </div>
+</div>
+<div id="next" class="next" aria-live="polite"></div>
+<div class="opts"><button id="hide" aria-pressed="false">Hide watched</button></div>
+<div id="list"></div>
+<section class="tips">
+  <h2>Before you press play</h2>
+  <ul>
+    <li>Stay through the credits. Marvel hides extra scenes in the middle and at the end.</li>
+    <li>Watch in the order shown here, not “chronological” order. It’s less confusing.</li>
+    <li>Skip trailers, cast lists and wiki pages for films you haven’t seen yet.</li>
+    <li>Everything streams on Disney+, though a few titles (the X-Men and Spider-Man films) vary by region.</li>
+  </ul>
+</section>
+<button class="reset" id="reset">Clear all ticks</button>
+</main>
+<script>
+var G=[
+{n:"Optional prologue",s:"Marvel’s list starts with two X-Men films. They aren’t MCU, so you can also save them for just before Deadpool & Wolverine.",i:[
+["X-Men","2000",1,"","p"],["X2: X-Men United","2003",1,"","p"]]},
+{n:"Phase 1",i:[
+["Iron Man","2008",0],["The Incredible Hulk","2008",0],["Iron Man 2","2010",0],["Thor","2011",0],
+["Captain America: The First Avenger","2011",1],["The Avengers","2012",1]]},
+{n:"Phase 2",i:[
+["Iron Man 3","2013",0],["Thor: The Dark World","2013",0],["Captain America: The Winter Soldier","2014",0],
+["Guardians of the Galaxy","2014",0],["Avengers: Age of Ultron","2015",0],["Ant-Man","2015",0]]},
+{n:"Phase 3",i:[
+["Captain America: Civil War","2016",0],["Doctor Strange","2016",0],["Guardians of the Galaxy Vol. 2","2017",0],
+["Spider-Man: Homecoming","2017",0],["Thor: Ragnarok","2017",0],["Black Panther","2018",0],
+["Avengers: Infinity War","2018",1],["Ant-Man and the Wasp","2018",0],["Captain Marvel","2019",0],
+["Avengers: Endgame","2019",1,"Pick the Endgame Encore version if you can find it. Marvel’s list uses it."],
+["Spider-Man: Far From Home","2019",0]]},
+{n:"Phase 4",i:[
+["WandaVision","2021",0,"Optional, but best before Multiverse of Madness and VisionQuest.","tv"],
+["Black Widow","2021",0],
+["Loki, seasons 1 and 2","2021–2023",1,"","tv"],
+["Shang-Chi and the Legend of the Ten Rings","2021",1],["Eternals","2021",0],
+["Spider-Man: No Way Home","2021",1],["Doctor Strange in the Multiverse of Madness","2022",1],
+["Thor: Love and Thunder","2022",0],["Black Panther: Wakanda Forever","2022",1]]},
+{n:"Phase 5 and 6",i:[
+["Ant-Man and the Wasp: Quantumania","2023",0],["Guardians of the Galaxy Vol. 3","2023",0],["The Marvels","2023",0],
+["Deadpool & Wolverine","2024",1],["Captain America: Brave New World","2025",1],["Thunderbolts*","2025",1],
+["The Fantastic Four: First Steps","2025",1,"Set in its own retro-1960s world, on purpose."],
+["Spider-Man: Brand New Day","2026",0,"Not on Marvel’s list, but it’s the last film before Doomsday."],
+["VisionQuest","2026",1,"","tv"]]},
+{n:"The finale",i:[
+["Avengers: Doomsday","2026",2,"In theaters now.","f","fin"]]}
+];
+var KEY="doomsday-checklist-v1",S={d:{},f:"all"};
+try{var r=localStorage.getItem(KEY);if(r){var p=JSON.parse(r);if(p&&p.d)S=p}}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function render(){
+  var h="",num=0,tot=0,dn=0,nx=null;
+  G.forEach(function(g,gi){
+    var rows="",gt=0,gd=0;
+    g.i.forEach(function(it,ii){
+      var k=it[4]||"f",isNum=(k==="f");
+      if(isNum)num++;
+      if(S.f==="off"&&!it[2])return;
+      var id=gi+"-"+ii,d=!!S.d[id];
+      gt++;tot++;if(d){gd++;dn++}
+      var label=isNum?num:(k==="tv"?"tv":"–");
+      if(!d&&!nx)nx=[it,id,label];
+      if(S.h&&d)return;
+      rows+='<li><label class="row'+(d?' d':'')+(it[5]?' '+it[5]:'')+'"><input type="checkbox" data-id="'+id+'"'+(d?' checked':'')+'>'
+        +'<span class="n">'+label+'</span><span class="t"><b>'+it[0]+'</b><i>'+it[1]+'</i>'+(it[3]?'<small>'+it[3]+'</small>':'')+'</span>'
+        +(it[2]===1?'<span class="tag">Short list</span>':it[2]===2?'<span class="tag">Finale</span>':'')+'</label></li>';
+    });
+    if(!rows)return;
+    h+='<h2>'+g.n+'<small>'+gd+'/'+gt+'</small></h2>'+(g.s?'<p class="sub">'+g.s+'</p>':'')+'<ul>'+rows+'</ul><button class="mk" data-g="'+gi+'">'+(gd===gt?'Undo this phase':'Mark this phase as watched')+'</button>';
+  });
+  document.getElementById("list").innerHTML=h;
+  renderNext(nx,dn);document.getElementById("hide").setAttribute("aria-pressed",!!S.h);
+  var pc=tot?Math.round(dn/tot*100):0;
+  document.getElementById("cnt").textContent=dn+" of "+tot+" watched";
+  document.getElementById("pct").textContent=pc+"%";
+  document.getElementById("fill").style.width=pc+"%";
+  document.getElementById("fAll").setAttribute("aria-pressed",S.f==="all");
+  document.getElementById("fOff").setAttribute("aria-pressed",S.f==="off");
+}
+document.getElementById("list").addEventListener("change",function(e){
+  var id=e.target.getAttribute("data-id");if(!id)return;
+  if(e.target.checked)S.d[id]=1;else delete S.d[id];
+  save();var y=window.scrollY;render();window.scrollTo(0,y);
+});
+document.getElementById("fAll").onclick=function(){S.f="all";save();render()};
+document.getElementById("fOff").onclick=function(){S.f="off";save();render()};
+function renderNext(nx,dn){
+  var e=document.getElementById("next");
+  if(!nx){e.innerHTML='<h3>You’re all caught up</h3><p class="nt">Nothing left on this list. Enjoy the movie.</p>';return}
+  var it=nx[0],fin=it[5]==="fin",lb=nx[2];
+  e.innerHTML='<h3>'+(fin?'You’re ready for the big one':(dn?'Up next':'Start here'))+'</h3>'
+   +'<p class="nt">'+((lb&&lb!=="tv"&&lb!=="–")?lb+'. ':'')+it[0]+' <span>'+it[1]+'</span></p>'
+   +(it[3]?'<p class="nn">'+it[3]+'</p>':'')
+   +'<button data-nx="'+nx[1]+'">Mark as watched</button>';
+}
+document.getElementById("next").addEventListener("click",function(e){
+  var id=e.target.getAttribute("data-nx");if(!id)return;
+  S.d[id]=1;save();render();
+});
+document.getElementById("list").addEventListener("click",function(e){
+  var g=e.target.getAttribute("data-g");if(g===null)return;
+  var gi=+g,all=true,ids=[];
+  G[gi].i.forEach(function(it,ii){if(S.f==="off"&&!it[2])return;var id=gi+"-"+ii;ids.push(id);if(!S.d[id])all=false});
+  ids.forEach(function(id){if(all)delete S.d[id];else S.d[id]=1});
+  save();var y=window.scrollY;render();window.scrollTo(0,y);
+});
+document.getElementById("hide").onclick=function(){S.h=!S.h;save();render()};
+var rb=document.getElementById("reset"),armed=0;
+rb.onclick=function(){
+  if(!armed){armed=1;rb.textContent="Tap again to clear everything";setTimeout(function(){armed=0;rb.textContent="Clear all ticks"},4000);return}
+  S.d={};armed=0;rb.textContent="Clear all ticks";save();render();
+};
+render();
+</script>
+</body>
+</html>
